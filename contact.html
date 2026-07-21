@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Sarfaraz Mehendi Products</title>
+    <meta name="description" content="Reach out to Sarfaraz Mehendi for wholesale inquiries, custom orders, or shipping feedback.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>🎉 Free Shipping on all orders above Rs. 3,000! Deliveries across Pakistan & India 🚚</p>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Sarfaraz <span>Mehendi</span></a>
+            
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Purity</a>
+                <a href="care.html">Stain Guide</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="icon-group">
+                    <a href="contact.html" class="icon-link" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+                    <button class="icon-link cart-trigger" id="cart-btn" aria-label="Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </button>
+                    <button class="mobile-toggle" aria-label="Toggle Menu" id="mobile-toggle-btn">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay & Nav -->
+    <nav class="mobile-nav" id="mobile-nav">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="shop.html" class="mobile-link">Shop Products</a>
+        <a href="about.html" class="mobile-link">Our Purity</a>
+        <a href="care.html" class="mobile-link">Stain Guide</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+    </nav>
+
+    <!-- Contact Content Section -->
+    <section class="container contact-section">
+        <div class="booking-wrapper">
+            <div class="booking-info">
+                <h2 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1.5rem;">Connect With Us</h2>
+                <p>Feel free to contact us for bulk inquiries, retail packages, or shipment queries. We offer customized white labeling and distribution tiers for salons and wedding planners.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>sales@sarfarazmehendi.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+92 300 1234567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Sojat Industrial Area, Rajasthan / Karachi, Pakistan</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="booking-form-container">
+                <form id="direct-order-form">
+                    <div class="form-group">
+                        <label for="order-name">Your Full Name</label>
+                        <input type="text" id="order-name" required placeholder="e.g., Sarfaraz Ali">
+                    </div>
+                    <div class="form-group">
+                        <label for="order-phone">WhatsApp Number</label>
+                        <input type="tel" id="order-phone" required placeholder="e.g., +92 300 1234567">
+                    </div>
+                    <div class="form-group">
+                        <label for="order-details">Your Inquiry or Order Details</label>
+                        <textarea id="order-details" rows="5" required placeholder="Enter products, quantities, and delivery address details..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send WhatsApp Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide-out Shopping Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>Your Shopping Bag</h3>
+            <button class="close-cart" id="close-cart-btn" aria-label="Close Cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <p class="empty-cart-message">Your bag is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="subtotal-row">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">Rs. 0</span>
+            </div>
+            <div class="cart-checkout-actions">
+                <button class="btn btn-primary w-100" id="checkout-btn">Checkout via WhatsApp</button>
+            </div>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sarfaraz Mehendi Products. All Rights Reserved. Pure Organic Henna Solutions.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript script -->
+    <script src="app.js"></script>
+</body>
+</html>

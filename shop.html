@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Sarfaraz Mehendi Products</title>
+    <meta name="description" content="Explore our premium collection of chemical-free mehendi cones, triple-sifted henna powder, and essential oils.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>🎉 Free Shipping on all orders above Rs. 3,000! Deliveries across Pakistan & India 🚚</p>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Sarfaraz <span>Mehendi</span></a>
+            
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="about.html">Our Purity</a>
+                <a href="care.html">Stain Guide</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="icon-group">
+                    <a href="contact.html" class="icon-link" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+                    <button class="icon-link cart-trigger" id="cart-btn" aria-label="Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </button>
+                    <button class="mobile-toggle" aria-label="Toggle Menu" id="mobile-toggle-btn">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay & Nav -->
+    <nav class="mobile-nav" id="mobile-nav">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="shop.html" class="mobile-link">Shop Products</a>
+        <a href="about.html" class="mobile-link">Our Purity</a>
+        <a href="care.html" class="mobile-link">Stain Guide</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+    </nav>
+
+    <!-- Shop Content Section -->
+    <section class="container" style="padding-top: 4rem; padding-bottom: 7rem;">
+        <div class="shop-filters-header">
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="cones">Cones</button>
+                <button class="filter-btn" data-filter="powder">Powders</button>
+                <button class="filter-btn" data-filter="oils">Oils</button>
+            </div>
+            
+            <div class="shop-search">
+                <input type="text" id="search-input" placeholder="Search product...">
+                <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-id="1" data-category="cones" data-name="Sarfaraz Bridal Henna Cones (Pack of 12)" data-price="1200">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Best Seller</span>
+                    <img src="assets/cones_product.png" alt="Bridal Henna Cones">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(94 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Bridal Cones (Pack of 12)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 1,200</span>
+                        <span class="original-price">Rs. 1,500</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-id="2" data-category="powder" data-name="Pure Rajasthani Sojat Henna Powder (250g)" data-price="800">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Organic</span>
+                    <img src="assets/bridal.png" alt="Sojat Henna Powder">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <span>(56 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Sojat Henna Powder (250g)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 800</span>
+                        <span class="original-price">Rs. 1,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-id="3" data-category="oils" data-name="Eucalyptus & Tea Tree Stain Oil (30ml)" data-price="400">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">New</span>
+                    <img src="assets/arabic.png" alt="Eucalyptus Mehendi Oil">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span>(32 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Eucalyptus Oil (30ml)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 400</span>
+                        <span class="original-price">Rs. 500</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-id="4" data-category="cones" data-name="Sarfaraz DIY Mehendi Kit" data-price="2500">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Save 20%</span>
+                    <img src="assets/minimal.png" alt="DIY Mehendi Kit">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(128 reviews)</span>
+                    </div>
+                    <h3 class="product-title">DIY Mehendi Kit</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 2,500</span>
+                        <span class="original-price">Rs. 3,200</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-id="5" data-category="cones" data-name="Practice Henna Cones (Pack of 6)" data-price="500">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Practice</span>
+                    <img src="assets/cones_product.png" alt="Practice Henna Cones">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span>(18 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Practice Cones (Pack of 6)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 500</span>
+                        <span class="original-price">Rs. 600</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-id="6" data-category="powder" data-name="Herbal Hair Henna Powder (500g)" data-price="1200">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Best Seller</span>
+                    <img src="assets/bridal.png" alt="Herbal Hair Henna Powder">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(84 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Hair Henna Powder (500g)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 1,200</span>
+                        <span class="original-price">Rs. 1,450</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card" data-id="7" data-category="oils" data-name="Cajuput Essential Oil Booster (50ml)" data-price="750">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Premium</span>
+                    <img src="assets/arabic.png" alt="Cajuput Essential Oil">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(42 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Cajuput Oil (50ml)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 750</span>
+                        <span class="original-price">Rs. 900</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card" data-id="8" data-category="cones" data-name="Bridal Mehendi Stencil Pack" data-price="350">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Accessories</span>
+                    <img src="assets/minimal.png" alt="Bridal Mehendi Stencils">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span>(67 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Mehendi Stencils (5 sheets)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 350</span>
+                        <span class="original-price">Rs. 450</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="product-card" data-id="9" data-category="powder" data-name="Organic Indigo Powder (200g)" data-price="950">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Organic</span>
+                    <img src="assets/bridal.png" alt="Indigo Powder">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span>(29 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Organic Indigo Powder (200g)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 950</span>
+                        <span class="original-price">Rs. 1,150</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide-out Shopping Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>Your Shopping Bag</h3>
+            <button class="close-cart" id="close-cart-btn" aria-label="Close Cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <p class="empty-cart-message">Your bag is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="subtotal-row">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">Rs. 0</span>
+            </div>
+            <div class="cart-checkout-actions">
+                <button class="btn btn-primary w-100" id="checkout-btn">Checkout via WhatsApp</button>
+            </div>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sarfaraz Mehendi Products. All Rights Reserved. Pure Organic Henna Solutions.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript script -->
+    <script src="app.js"></script>
+</body>
+</html>

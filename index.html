@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarfaraz Mehendi Products | Premium Organic Henna</title>
+    <meta name="description" content="Premium, 100% organic Mehendi cones, triple-sifted Sojat henna powder, and premium essential oils. Made with love and chemical-free ingredients.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>🎉 Free Shipping on all orders above Rs. 3,000! Deliveries across Pakistan & India 🚚</p>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Sarfaraz <span>Mehendi</span></a>
+            
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Purity</a>
+                <a href="care.html">Stain Guide</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="icon-group">
+                    <a href="contact.html" class="icon-link" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+                    <button class="icon-link cart-trigger" id="cart-btn" aria-label="Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </button>
+                    <button class="mobile-toggle" aria-label="Toggle Menu" id="mobile-toggle-btn">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay & Nav -->
+    <nav class="mobile-nav" id="mobile-nav">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="shop.html" class="mobile-link">Shop Products</a>
+        <a href="about.html" class="mobile-link">Our Purity</a>
+        <a href="care.html" class="mobile-link">Stain Guide</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+    </nav>
+
+    <!-- Hero Banner Slider -->
+    <section class="hero-slider">
+        <div class="slide">
+            <div class="slide-content">
+                <span class="slide-badge">100% Preservative Free</span>
+                <h1 class="slide-title">Sarfaraz Organic Cones</h1>
+                <p class="slide-desc">Handcrafted with pure premium essential oils and organic henna leaves from Sojat farms. Designed for rich, dark stains and silky-smooth flow.</p>
+                <a href="shop.html" class="btn btn-primary">Shop Collection</a>
+            </div>
+            <div class="slide-image">
+                <img src="assets/hero_product.png" alt="Sarfaraz Mehendi Products Range">
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Sub-Banners -->
+    <section class="category-banners container">
+        <div class="banner-card">
+            <div class="banner-text">
+                <h3>Henna & Cones</h3>
+                <p>Pure organic handcrafted paste</p>
+                <a href="shop.html" class="banner-link">Shop Cones <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <img src="assets/cones_product.png" alt="Mehndi cones category">
+        </div>
+        <div class="banner-card">
+            <div class="banner-text">
+                <h3>Stain Boosters</h3>
+                <p>Triple-sifted powders & essential oils</p>
+                <a href="shop.html" class="banner-link">Shop Boosters <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <img src="assets/arabic.png" alt="Henna powders category">
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="container" style="margin-bottom: 7rem;">
+        <div class="section-header">
+            <span class="subtitle">Curated Collection</span>
+            <h2>Our Featured Best Sellers</h2>
+        </div>
+
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-id="1" data-name="Sarfaraz Bridal Henna Cones (Pack of 12)" data-price="1200">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Best Seller</span>
+                    <img src="assets/cones_product.png" alt="Bridal Henna Cones">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(94 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Bridal Cones (Pack of 12)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 1,200</span>
+                        <span class="original-price">Rs. 1,500</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-id="2" data-name="Pure Rajasthani Sojat Henna Powder (250g)" data-price="800">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">Organic</span>
+                    <img src="assets/bridal.png" alt="Sojat Henna Powder">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <span>(56 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Sojat Henna Powder (250g)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 800</span>
+                        <span class="original-price">Rs. 1,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-id="3" data-name="Eucalyptus & Tea Tree Stain Oil (30ml)" data-price="400">
+                <div class="product-image-wrapper">
+                    <span class="product-badge">New</span>
+                    <img src="assets/arabic.png" alt="Eucalyptus Mehendi Oil">
+                    <button class="quick-add-btn">Add to Bag</button>
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span>(32 reviews)</span>
+                    </div>
+                    <h3 class="product-title">Eucalyptus Oil (30ml)</h3>
+                    <div class="product-pricing">
+                        <span class="current-price">Rs. 400</span>
+                        <span class="original-price">Rs. 500</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="shop.html" class="btn btn-secondary">View All Products</a>
+        </div>
+    </section>
+
+    <!-- Slide-out Shopping Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>Your Shopping Bag</h3>
+            <button class="close-cart" id="close-cart-btn" aria-label="Close Cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Dynamic Cart Items -->
+            <p class="empty-cart-message">Your bag is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="subtotal-row">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">Rs. 0</span>
+            </div>
+            <div class="cart-checkout-actions">
+                <button class="btn btn-primary w-100" id="checkout-btn">Checkout via WhatsApp</button>
+            </div>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sarfaraz Mehendi Products. All Rights Reserved. Pure Organic Henna Solutions.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript script -->
+    <script src="app.js"></script>
+</body>
+</html>
